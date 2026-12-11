@@ -4,6 +4,28 @@
  */
 const APPS_DATA = [
   {
+    id: "whistleboard-tactics-board",
+    title: "Whistleboard: Tactics Board",
+    category: "Productivity",
+    platforms: ["android"],
+    badge: "Coaching",
+    iconUrl: "https://play-lh.googleusercontent.com/pcsb/AEecphZcBWwiv-nyffy_F6p-JGT30YKs1OxlQdYkixaaKGrundrkViIuclledBIspuTeyhzQFZLhZ5yBT4e-DMaQAjT54ZEFOL-0=s512",
+    shortDesc: "Tactics board for soccer and basketball coaches: draw and animate plays, then share them with the team.",
+    iosUrl: null,
+    androidUrl: "https://play.google.com/store/apps/details?id=com.hassanawan.whistleboard"
+  },
+  {
+    id: "job-hours-tracker-timesheet",
+    title: "Job Hours Tracker & Timesheet",
+    category: "Productivity",
+    platforms: ["android"],
+    badge: "Trades",
+    iconUrl: "https://play-lh.googleusercontent.com/pcsb/AEecpharC53BLS6g4KTl7-PqyXKHakwAgO8Z59UOMbH6ugY7pFiZfRqzsoNop0ufMNwDR6maQvn5ncZ_wcvzSAW6J27rCrKtxlNm=s512",
+    shortDesc: "Job time tracking, timesheets and invoice PDFs, so tradespeople get paid for every hour on site.",
+    iosUrl: null,
+    androidUrl: "https://play.google.com/store/apps/details?id=com.hassanawan.jobhours"
+  },
+  {
     id: "double-out-darts-scorer",
     title: "Double Out: Darts Scorer",
     category: "Games",
@@ -282,12 +304,12 @@ const APPS_DATA = [
     id: "simple-birthday-tracker-diary",
     title: "Simple Birthday Tracker Diary",
     category: "Lifestyle",
-    platforms: ["ios"],
+    platforms: ["ios", "android"],
     badge: "Lifestyle",
     iconUrl: "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/81/c9/ad/81c9ad81-ef2f-ba4c-8d0b-75e9f4da8704/AppIcon-0-0-1x_U007epad-0-85-220.jpeg/512x512bb.jpg",
     shortDesc: "Never miss a friend or family member's birthday, anniversary, or milestone with timely alerts.",
     iosUrl: "https://apps.apple.com/us/app/simple-birthday-tracker-diary/id6472795838",
-    androidUrl: null
+    androidUrl: "https://play.google.com/store/apps/details?id=com.hassanawan.birthdaytracker"
   },
   {
     id: "simple-homework-tracker-diary",
